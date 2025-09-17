@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f6fa;
+  color: #222222;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease;
+}
+
+.container > h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 24px;
+  color: #0b6cff;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.card header img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 12px;
+}
+
+.card header h2 {
+  margin-bottom: 8px;
+  font-size: 24px;
+  color: #111111;
+}
+
+.card header p {
+  color: #555555;
+  font-size: 15px;
+}
+
+main section {
+  margin-bottom: 26px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+main section h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: #0b6cff;
+  border-left: 4px solid #0b6cff;
+  padding-left: 8px;
+}
+
+.bio-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.bio-table th,
+.bio-table td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.bio-table th {
+  width: 40%;
+  font-weight: 600;
+  color: #444444;
+}
+
+ul {
+  list-style: disc inside;
+  padding-left: 10px;
+}
+
+a {
+  color: #0b6cff;
+  text-decoration: none;
+}
